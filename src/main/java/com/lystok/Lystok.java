@@ -34,7 +34,7 @@ public final class Lystok {
     /** This library's version. */
     public static final String VERSION = "0.1.0";
 
-    private static final String DEFAULT_BASE_URL = "https://api.lystok.com";
+    private static final String DEFAULT_BASE_URL = "https://lystok-api.voloshyn.space";
     private static final Set<Integer> RETRY_STATUSES = Set.of(408, 429, 500, 502, 503, 504);
 
     private final String apiKey;
@@ -230,7 +230,7 @@ public final class Lystok {
             return this;
         }
 
-        /** Default {@code https://api.lystok.com}. */
+        /** Default {@code https://lystok-api.voloshyn.space}. */
         public Builder baseUrl(String baseUrl) {
             this.baseUrl = baseUrl;
             return this;
